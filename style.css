@@ -1,0 +1,2062 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hamburger{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.hamburger img{
+    max-width: 100%;
+    height: 20px;
+    background-color: #181818;
+   
+}
+
+.side-in{
+    display: flex;
+    align-items: center;
+}
+
+nav{
+    display: grid;
+    grid-template-columns: 0fr 1fr 4fr  1fr 1fr;
+    width: 100%;
+    height: 13vh;
+    background-color: #181818;
+}
+
+.logo{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+#logo_img{
+    max-width: 100%;
+    height: 20px;
+    background-color: #181818;
+    padding-right: 25px;
+    padding-left: 25px;
+}
+
+header{
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+}
+
+
+
+.side{
+    
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 0px;
+}
+.text-abc{
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+    color: #fff;
+
+}
+.grid{
+    
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1.2fr 1fr 1.6fr 1.2fr;
+}
+
+.text{
+    display: inline-flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    font-family: "Montserrat", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    line-height: 21px;
+    cursor: pointer;
+    gap: 6px;
+
+
+}
+
+
+
+.text .angle {
+    transition: transform 0.25s ease;
+}
+
+
+.text::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to bottom,red , transparent 100%);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+.text.active{
+    font-size: 15px;
+    font-weight: bold;
+    background: linear-gradient(180deg,black 40% ,#ed2020 );
+    
+}
+
+
+.text.active .angle {
+    transform: rotate(180deg);
+}
+
+.text.active::after {
+    opacity: 1;
+}
+.dropdown-container{
+    display: none;
+    max-width: 100%;
+    height: 83vh;
+    padding-top: 20px;
+    background-color: #000000;
+    box-sizing: border-box;
+}
+
+
+.service-container{
+    max-width: 100%;
+    height: 90%;
+    margin-left: 5vw;
+    margin-right: 5vw;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    background-color: black;
+    
+
+}
+
+.sci {
+    width: 100%;                 
+    background: #000;
+    color: #fff;
+    overflow: hidden;
+    
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    position: relative;
+}
+
+
+.sci-img {
+    width: 100%;
+    height: 100%;                
+    
+}
+
+.sci-img  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;            
+    display: block;
+}
+
+
+
+.sci-content {
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    padding: 10px 30px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    
+    color: #fff;
+    
+    background: linear-gradient(
+        to top,
+        rgba(24, 24, 24, 1) 80%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    
+    
+}
+
+.sci-content h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.arrow {
+    font-size: 26px;
+    opacity: 0.8;
+}
+
+.lower:hover,
+.left:hover,
+.right:hover,
+.upper:hover  {
+    transform: scale(1.1);
+    transition: 0.4s ease-in-out;
+}
+
+
+.sci-mid {
+    display: grid;
+    grid-template-rows: 1fr 1.5fr;
+    gap: 20px;
+}
+
+.sci-mid-row {
+    position: relative;
+    overflow: hidden;
+}
+
+.sci-mid-row .sci-img {
+    height: 100%;
+}
+
+.mci {
+    width: 100%;                 
+    background: #000;
+    color: #fff;
+    overflow: hidden;
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    position: relative;
+}
+
+.mci-img {
+    width: 100%;
+    height: 100%;               
+    
+}
+.mci-img  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;            
+    display: block;
+}
+.mci-content {
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    padding: 10px 30px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    
+    color: #fff;
+    
+    background: linear-gradient(
+        to top,
+        rgba(24, 24, 24, 1) 80%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    
+    
+}
+
+.mci-content h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+}
+.mci-mid {
+    display: grid;
+    grid-template-rows: 1fr 1.5fr;
+    gap: 20px;
+}
+.mci-end{
+    display: grid;
+    grid-template-rows: 1.5fr 1fr;
+    gap: 20px;
+}
+.mci-mid-row {
+    position: relative;
+    overflow: hidden;
+}
+.mci-mid-row .mci-img {
+    height: 100%;
+}
+
+
+.service-know-more{
+    max-width: 100%;
+    background-color: black;
+    margin-top: 6px;
+    padding-left: 15px;
+    margin-right: 5vw;
+    margin-left: 5vw;
+    display: flex;
+    justify-content: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    color: red;
+    font-size: 16px;
+    line-height: 23px;
+
+}
+
+
+
+
+
+.shop-container{
+    max-width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 3fr ;
+    gap: 20px;
+    background-color:yellow;
+    
+}
+
+.shop {
+    width: 100%;    
+    
+               
+    background: #000;
+    color: #fff;
+    overflow: hidden;
+    
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    position: relative;
+    border: 1px solid black;
+
+}
+.shop-left{
+    background-color: #282828;
+    
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    
+}
+
+.shop-left-box-content {
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    padding: 20px 20px;
+    
+    width: 100%;
+    
+    color: #fff;
+
+}
+.shop-left-box-contents{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #373737;
+    width: 100%;
+    gap: 16px;
+    padding-top:20px ;
+    padding-bottom: 20px;
+    margin:0
+}
+.shop-left-box-contents h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+    color: rgb(218, 41, 28);
+    line-height: 24px;
+    
+}
+
+.shop-left-box-content h3 {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+}
+.arrows {
+    font-size: 30px;
+    opacity: 0.8;
+    transform: translateY(-4px);
+    
+}
+
+.dropdown-container.active {
+    display: block;
+}
+
+
+
+/* **************************************************navbar ends**************************** */
+
+
+
+
+
+
+
+
+.carousel-container{
+    width: 100%;
+    height: 100%;
+    margin: 0 ;
+    position: relative;
+    overflow: hidden;
+    
+}
+
+.carousel-wrapper{
+
+    display: flex;
+    transition: all 0.5s ease-in-out;
+}
+
+.carousel-slide{
+    position: relative;
+    width: 100%; 
+    height: 100vh;
+    flex-shrink: 0;
+    
+}
+
+.carousel-slide img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.carousel-slide p{
+    position: absolute;
+    top: 35%;
+    left: 10%;
+    
+    color: white;
+    font-family: "Oswald", sans-serif;
+    font-weight: 600; 
+    
+
+    font-size: 50px;         
+         
+    text-transform: uppercase;
+    color: white;            
+    margin: 0;
+    z-index: 10; 
+}
+.carousel-slide h5{
+    position: absolute;
+    top: 51%;
+    left: 10%;
+    
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400; 
+    
+
+    font-size: 14px;         
+         
+    text-transform: uppercase;
+    color: white;            
+    margin: 0;
+    z-index: 10; 
+}
+.carousel-slide button {
+    position: absolute;
+    top: 57%;            
+    left: 10%;
+    padding: 15px 25px;
+    background: rgba(56, 55, 55, 0.772);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 14px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carousel-slide button:hover {
+    background: white;
+    color: black;
+}
+
+.dot-container{
+    position: absolute;
+    left: 10%;
+    bottom: 21%;
+    z-index: 10;
+    display: flex;
+    gap: 6px;
+
+}
+
+
+.carousel-dot{
+    height: 2px;
+    width: 30px;
+    background-color: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    margin: 0 8px;
+    transition: transform 0.3s ease ,background-color 0.3s;
+    border: none;
+    padding: 0;
+    transform-origin: center;
+
+}
+
+.carousel-dot.active {
+    background-color: #fff;
+    transform: scale(1.5);
+}
+
+
+
+
+
+/* ***************************headlightsection*********************************** */
+.card-parent{
+    position: relative;
+    width: 100%;
+    height: 120vh;
+    overflow: visible;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("https://www.royalenfield.com/content/dam/royal-enfield-revamp/home/new/in-the-headlights/webp/background-image-new.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.card-parent::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.8); 
+    z-index: 0;
+}
+
+.headlight-heading{
+    position: absolute;
+    color: white;
+    z-index: 3;
+    top: 50px;
+    left: 10vw;
+    font-family: "Oswald",sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+}
+
+
+.card-carousel-container{
+    max-width: 38%;
+    height: 65vh;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+    z-index: 2;
+}
+.card-carousel-wrapper{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    transition: all 0.5s ease-in-out;
+    
+    
+    
+}
+.card-carousel-slide{
+    
+    max-width: 100%; 
+    flex-shrink: 0;
+    background: #2B2B2B;
+    overflow: hidden;
+}
+
+.card-carousel-btn{
+    position: absolute;
+    transform: translateY(-50%);
+    background-color: #252525;
+    border-radius: 50%;
+    border: 1px solid rgba(240, 255, 255, 0.146);
+    top: 50%;
+    width: 50px;
+    height: 50px;
+  
+    cursor: pointer;
+    font-size: 20px;
+    color:white;
+    z-index: 10;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+#prevCardBtn {
+    left: calc(50% - 17.5% - 60px);
+      
+}
+
+
+#nextCardBtn {
+    right: calc(50% - 17.5% - 60px); 
+    
+}
+
+.card-carousel-btn:hover{
+    background-color: #2B2B2B;
+    color: #FFD748;
+    border: 1px solid white;
+}
+
+
+
+
+.headlight-card-image{
+    width: 100%;
+    height: 40vh;
+    padding: 20px;
+    position: relative;
+    
+   
+}
+.headlight-card-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    
+
+    
+}
+.headlight-card-image h2 {
+    position: absolute;
+    bottom: 50px;
+    left: 40px;
+    max-width: 350px;
+    font-family: "Oswald", sans-serif;
+    font-size: 28px;
+    font-weight: 500 ;
+    color: white;
+    letter-spacing: 1px;
+    
+    margin: 0;
+}
+
+
+.headlight-card-description {
+  padding: 8px 25px 0 25px;
+  height: 13vh;
+}
+
+.headlight-card-description p {
+  max-width: 650px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  color: white;
+  margin: 0;
+  line-height: 24px;
+}
+
+.headlight-card-button {
+  padding: 8px 25px;
+  display: flex;
+  gap: 25px;
+}
+
+
+.re-btn-outline {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.re-btn-outline,
+.re-btn-filled {
+    width: 100%;
+    display: block;
+    padding:  16px 16px;          
+    text-align: center;
+    
+    
+}
+
+.re-btn-outline:hover {
+    background: #fff;
+    color: #000;
+}
+
+
+.re-btn-filled {
+  background: linear-gradient(90deg ,#6A6A6A,#181818);
+  border: none;
+  color: #FFD748;  
+  
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.re-btn-filled:hover {
+  background: linear-gradient(90deg ,#181818,#6A6A6A);
+} 
+
+
+/* **************************************slider section********************************************** */
+
+
+.bike{
+    width: 100%;
+    height: 145vh;
+    background-color: #181818;
+    position: relative;
+    box-sizing: border-box;
+}
+.bike-heading{
+    width:80% ;
+    height: 15vh;
+    margin-left: 4vw;
+    margin-right: 4vw;
+    
+}
+.bike-heading h2{
+    
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-weight: 700; 
+    font-size: 30px;
+    padding-top: 35px;
+    padding-left: 75px;
+    line-height: 21px;
+    color: #ffffff;
+}
+
+
+.bike-category-container {
+    max-width: 100%;
+    height:16vh;
+    margin-left: 12vw;
+    margin-right: 12vw;
+    overflow: hidden;
+
+    background-color:#181818;
+    box-sizing: border-box;
+}
+
+.bike-shadow{
+    position: absolute;
+    left:29vw;
+    bottom: 12vw;
+}
+
+.bike-category-shadow{
+    position: absolute;
+    
+    width: 90vw;
+    left: 4vw;
+    top: 28vh;
+
+}
+.bike-category-wrapper {
+    
+    display: flex;
+    transition: all 0.5s ease-in-out;
+   
+}
+.motorcycle-carousel-bike-category {
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.bike-names-category-top {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 20px;
+}
+
+.bike-names-category-top h2 {
+    font-size: 18px;
+    
+    font-family: 'Oswald',  sans-serif;
+    font-weight: 400; 
+    
+    color:rgb(166,166,166);
+    opacity: 0.15;      
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+    
+}
+
+
+.bike-names-category-top h2.active {
+    opacity: 0.8;
+    transform: scale(1.1); 
+    transform: translateY(8px);
+    font-size: 20px;
+    line-height: 40px;
+}
+
+
+.bike-name-container {
+    max-width: 100%;
+    height: 20vh;
+    margin-left:10vw;
+    margin-right: 10vw;
+    overflow: hidden;
+    
+    background-color:#181818;
+    box-sizing: border-box;
+}
+.bike-name-wrapper {
+    
+    display: flex;
+    margin-top: 25px;
+    transition: all 0.5s ease-in-out;
+   
+}
+.motorcycle-carousel-bike-names {
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.bike-names-top {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+    margin-top: 20px;
+    
+}
+
+.bike-names-top h2 {
+    font-family: "Oswald",sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #ffffff;
+    opacity: 0.35;      
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+
+.bike-names-top h2.active {
+    opacity: 1;
+    transform: scale(1.1); 
+}
+
+
+.bike-image-container {
+    max-width: 100%;
+    margin-left: 4vw;
+    margin-right: 4vw;
+    height: 70vh;
+    overflow: hidden;
+    position: relative;
+    background-color: #181818;
+    box-sizing: border-box;
+}
+
+.bike-image-wrapper {
+    display: flex;
+    transition: all 0.5s ease-in-out;
+}
+
+.motorcycle-carousel-bike-images {
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.motorcycle-carousel-bike-images img{
+    padding-left: 10px;
+    padding-top: 25px;
+    max-width: 45%;
+     object-fit: cover;    
+}
+.bike-know-more{
+    max-width: 100%;
+    background-color: #181818;
+    margin-right: 4vw;
+    margin-left: 4vw;
+    display: flex;
+    justify-content: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    color: red;
+    font-size: 16px;
+
+}
+
+.image-buttons {
+    max-width: 100%;
+    margin-left: 4vw;
+    margin-right: 4vw;
+    padding-left: 42px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    background-color: #181818;
+}
+
+.image-buttons button {
+    padding: 6px 40px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 2px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    font-family: 'Montserrat', sans-serif;
+    transition: 0.3s ease;
+}
+
+
+.configure {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+}
+.configure:hover {
+    border-color: #fff;
+}
+
+
+.book-ride {
+    background: linear-gradient(90deg, #3a3a3a, #1f1f1f);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffcc00; 
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0px;
+}
+.book-ride span {
+    font-size: 35px;
+    margin-left: 10px;
+}
+.book-ride:hover {
+    
+    background: linear-gradient(90deg,  #1f1f1f,#3a3a3a);
+}
+
+#prevSliderBtn, 
+#nextSliderBtn {
+    position: absolute;
+    top: 38vh;
+
+    transform: translateY(-50%);
+    z-index: 20;
+
+    width: 50px;
+    height:50px;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.1);
+    border: 1.5px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(4px);
+
+    color: white;
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+#prevSliderBtn:hover, 
+#nextSliderBtn:hover {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+
+#prevSliderBtn {
+    left: 4vw;      
+}
+
+#nextSliderBtn {
+    right: 4vw;     
+}
+
+
+
+
+/* *******************************8motoculturesectiondesign************************* */
+
+.motoculture{
+    width: 100%;
+    height: 105vh;
+    background-color: #181818;
+    position: relative;
+
+}
+.motoculture-heading{
+    background-color:#181818;
+    width: 100%;
+    height: 20vh;
+    font-family: "Oswald", sans-serif;
+    
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    font-style: normal;
+    color:white;
+    bottom: 0;
+    box-sizing: border-box;
+    display: flex;
+    align-items: end;
+}
+.motoculture h3{
+    padding-left: 10vw;
+    
+    
+}
+
+.motoculture-container{
+    width: 100%;
+    height: 80vh;
+    position: relative; 
+    overflow: hidden; 
+    
+}
+
+.motoculture-wrapper{
+
+    margin-top: 8vh;
+    margin-left: 10vw;
+    margin-bottom: 8vh;
+     height: 67vh;
+    max-width:90%;
+    overflow: hidden;        
+    gap: 20px; 
+    flex-shrink: 0;
+    
+} 
+.motoculture-wrapper-track {
+    display: flex;
+    width: 200%;
+    height:100%;
+    transition: transform 0.5s ease-in-out;
+    
+}
+
+
+.motoculture-slides{
+    width: 100%;
+    
+    position: relative;
+    
+    border-radius: 6px;
+    display:flex;
+    overflow: hidden;
+}
+.motoculture-slides-children{
+    position: relative;
+    cursor: pointer;
+}
+.abc{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.motoculture-slides-children img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.motoculture-desc{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: #ffffff;
+    z-index: 2;
+   
+    
+}
+.motoculture-desc-container{
+    position: absolute;
+    background-color: #181818;
+     background: linear-gradient(
+        to top,
+        rgba(0, 0, 0,0.7) 80%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    z-index: 1;
+}
+.motoculture-desc h5{
+    margin: 0 0 30px;
+    font-size: 40px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+}
+
+.motoculture-desc hr {
+
+    
+    width: 320px;
+    border: 1px solid #EDEDED;
+    margin: 0 0 32px 0;
+}
+.motoculture-desc p {
+    margin: 6px 0 0;
+    font-size: 20px;
+    font-weight: 300;
+    font-family: 'Montserrat', sans-serif;
+}
+.motoculture-btn{
+    position: absolute;
+    transform: translateY(-50%);
+    background-color: rgba(35, 35, 35, 0.9);
+    border-radius: 50%;
+    
+    top: 59%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    font-size: 40px;
+    font-weight: 100;
+    font-family: 'Montserrat', sans-serif;
+    color:white;
+    z-index: 10;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+    
+}
+
+.motoculture-btn.hidden{
+    display: none;
+}
+.motoculture-btn.prev {
+    left: 10.5vw;
+    padding-right: 5px;
+    padding-bottom: 5px;
+}
+
+.motoculture-btn.next {
+    right: 10.5vw;
+    padding-left: 5px;
+    padding-bottom: 5px;
+}
+
+/* *******************rideandlatestsectiondesigning************************* */
+
+
+
+.ride-latest{
+    background-color: black;
+    position: relative;
+    width: 100%;
+    height: 194vh;
+    padding-left: 10vw;
+    padding-right: 10vw;
+    
+
+}
+.ride-heading{
+    
+    background-color:black;
+    color : white;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    
+}
+.ride-heading-content{
+    
+    font-family: "Oswald", sans-serif;
+    font-size: 35px;
+    font-weight: 500;
+}
+.ride-images{
+    
+    background-color: black;
+    height:74vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+    gap: 16px;
+}
+.ride-images-item {
+    position: relative;
+    overflow: hidden;
+    font-family: "Montserrat",sans-serif;
+    
+}
+.ride-images-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+   
+}
+
+.rl-img-bg-effect{
+    position: absolute;
+    background-color: #181818;
+    background: linear-gradient(
+        to top,
+        rgba(12, 12, 12,0.75) 80%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    z-index: 1;
+}
+
+.ride-images-item p {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    
+    z-index: 3;
+    transition: all 0.5s ease-in-out;
+}
+.rl-hide-content{
+    position: absolute;
+    bottom: 0;
+    z-index: 5;
+    
+    
+    left: 12px;
+    transform: translateY(55px);
+    transition: transform 0.5s ease-in-out;
+}
+.rl-hide-content h6{
+    
+    font-family: "Montserrat",sans-serif;
+    font-size: 14px;
+    color: white;
+    font-weight: 400;
+    margin:7px;
+    }
+.ride-images-item:hover  p {
+    transform: translateY(-40px);
+
+}
+
+
+.ride-images-item:hover .rl-hide-content {
+     
+    transform: translateY(0);
+   
+    
+}
+
+.tall-left {
+    grid-row: span 2;
+}
+
+.tall-right {
+    grid-row: span 2;
+}
+
+.mid-top {
+    grid-column: 2 / 3;  
+    grid-row: 1 / 2;
+}
+
+.mid-bottom {
+    grid-column: 2 / 3;  
+    grid-row: 2 / 2;
+}
+
+.latest-heading{
+    background-color: black;
+    position: relative;
+    height:20vh;
+    display: flex;
+    align-items: center;
+    
+}
+
+.latest-heading button{
+    position: absolute;
+    right: 0;
+    color:red;
+    cursor: pointer;
+    
+    position: absolute;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    background-color: black;
+    border: none;
+    
+}
+.latest-heading-content{
+    color: white;
+    
+    padding-left: 25px;
+    font-family: "Oswald", sans-serif;
+    font-size: 30px;
+}
+
+.latest-images{
+    padding-left: 20px;
+    
+    height:74vh ;
+    
+    
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+.latest-images-card{
+   
+    position: relative;
+    overflow: hidden;
+    background-color: black;
+}
+.latest-images-card-desc{
+    position: absolute;
+    background-color: #181818;
+    background: linear-gradient(
+        to top,
+        rgba(16, 16, 16,0.8) 80%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 31%;
+    z-index: 1;
+}
+.latest-images-card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.latest-images-card img:hover{
+    transition: transform 0.3s ease-in-out;
+    transform: scale(1.03);
+}
+
+.event-tag {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #ffca28;
+    padding: 12px 32px;
+    border-radius: 2px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+
+
+
+.event-info {
+    position: absolute;
+    left: 10px;
+    bottom: 16px;
+    
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    
+}
+
+
+.event-info h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 15px;
+}
+
+
+.location,
+.date {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    margin: 12px 0;
+    opacity: 0.9;
+    font-weight: 400;
+}
+
+.rl-know-more {
+    font-size: 12px;
+    color:rgb(218, 41, 28);
+    font-weight: 700;
+    margin-top: 15px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+
+/* *************************************legacysectionstyling************************************* */
+
+
+.legacy
+{   position:relative;
+    width: 100%;
+    height: 130vh;
+    background-color: #181818;
+    padding-left: 15vw;
+    padding-right: 15vw;
+}
+.legacy-heading{
+    width: 100%;
+    height: 30vh;
+    font-family: "Oswald",sans-serif;
+    font-weight: 200;
+    font-size: 20px;
+    color: white;
+    display: flex;
+    
+    align-items: center;
+    
+}
+.legacy-image-container{
+    width: 100%;
+    height: 70vh;
+    
+    position: relative;
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    perspective: 1600px;
+}
+
+
+
+.legacy-wrapper{
+    
+    position: relative;
+    width: 100%;
+    height: 100%;
+    
+}
+
+.legacy-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transform-origin: center;
+    transform: translateZ(-350px) scale(0.75) rotateY(-25deg);
+    transition:
+        opacity 0.7s ease,
+        transform 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94); 
+}
+
+
+.legacy-slide.active {
+    opacity: 1;
+    transform: translateZ(0px) scale(1) rotateY(0deg);
+    z-index: 3;
+}
+
+
+.legacy-slide.going-back {
+    opacity: 0.35;
+    transform: translateZ(-600px) scale(0.6) rotateY(35deg);
+    z-index: 1;
+}
+.legacy-slide.behind {
+    opacity: 0.55;
+    transform: translateZ(-250px) scale(0.85) rotateY(-10deg);
+    z-index: 2;
+}
+
+.legacy-slide img{
+   
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    
+}
+.legacy-slide-info p{
+    position:absolute;
+    bottom: 0;
+    margin:0 4.5vw;
+    line-height: 24px;
+    margin-bottom: 30px;
+    font-family: "Montserrat",sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: #fff;
+    z-index: 5;
+}
+.legacy-slide-bg-effect{
+    position: absolute;
+    background-color: #181818;
+     background: linear-gradient(
+        to top,
+        rgba(0, 0, 0,0.6) 70%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 15%;
+    z-index: 1;
+}
+.legacy-btn {
+    position: absolute;
+    top: 45%;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background: #262626;
+    color: #fff;
+    border:none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 28px;
+    z-index: 10;
+    opacity: 0.8;
+}
+
+.legacy-explore-btn{
+    width: 100%;
+    height: 30vh;
+    font-family: "Montserrat",sans-serif;
+    font-size: 16px;
+    font-weight: bolder;
+    line-height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.legacy-explore-btn button{
+    
+    padding: 20px 120px;
+    color: #fff;
+    background: linear-gradient(120deg, rgb(100, 100, 100), rgb(30, 30, 30));
+    border: none;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+.legacy-explore-btn button:hover{
+     background: linear-gradient(120deg, rgb(30, 30, 30), rgb(100, 100, 100));
+}
+
+.legacy-btn:disabled {
+    opacity: 0.2;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.prev {
+    left: 10.5vw;
+    padding-top: 5px;
+}
+.next {
+    right: 10.5vw;
+    padding-top: 5px;
+}
+
+
+/* *************************************locateussectionstyling********************************* */
+
+
+.locate{
+    width:100%;
+    height:95vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #000;
+}
+
+.locate-content {
+    background: url("https://www.royalenfield.com/content/dam/revamp-dam/home/locate-us/locate-us.webp") 
+                center/cover no-repeat;
+    background-color: blue;
+    width: 80%;
+    height: 69vh;  
+    position: relative;
+    color: #fff;
+    
+}
+
+
+.locate-container {
+    position: relative;
+    height: 100%;
+    width: 100%;  
+}
+
+.locate-left{
+    position: absolute;
+    margin-top: 10%;
+    margin-right: 50%;
+    left:45px;
+   max-width: 330px;
+
+}
+
+.locate-left h1 {
+    font-family: "Oswald",sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    padding-bottom: 12px;
+    
+    
+}
+
+.locate-left p {
+    font-size: 14px;
+    font-family: "Montserrat",sans-serif;
+    font-weight: 300;
+    line-height: 21px;
+}
+.locate-right {
+    position: absolute;
+    margin-top: 9%;
+    margin-left: 51%;
+    font-family: "Montserrat",sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #fff;
+}
+
+
+.locate-input-box {
+    width: 100%;
+    padding-top: 10px;
+}
+
+.locate-input-box input {
+    width: 99%;
+    padding: 12px 50px 12px 15px;
+    font-size: 16px;
+    background: rgb(0, 0, 0);
+    border: 1px solid black;
+    color:#3f5b5b;
+}
+
+.locate-input-box input::placeholder {
+    color: #303030e5;
+}
+
+.locate-search-for {
+    margin: 18px 0 6px;
+   }
+
+.locate-buttons{
+    width:100%;
+    display:grid;
+    grid-template-columns: 1fr 1.5fr 2fr;
+}
+.locate-buttons button {
+    padding: 12px 16px;
+    margin-right: 12px;
+    background: #373737;
+    border: 1px solid #77777700;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.locate-buttons button:hover {
+    background: rgba(255, 255, 255,);
+}
+
+
+/* ********************************shopsectionstyling******************* */
+
+
+.shop{
+    width: 100%;
+    height: 135vh;
+    background-color: #181818;
+    
+}
+.shop-test{
+    
+    height: 25vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+   
+}
+.shop-test h2{
+    
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 500;
+}
+.shop-images{
+    width: 100%;
+    height:100vh;
+    display:grid;
+    
+   
+    grid-template-columns: repeat(3 ,1fr);
+    gap: 25px;
+    
+    
+}
+.shop-images-card{
+    position: relative;
+    width: 100%;
+    height: 100%; 
+    overflow: hidden;
+    border: 1px solid rgb(70,70,70);
+}
+
+.shop-images-card img{
+    object-fit: cover;
+    width:100%;
+    height:75%;
+}
+.shop-images-text {
+    position: absolute;
+    bottom: 20px;          
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 100%;
+    color: white;
+    z-index: 4;
+   
+}
+.shop-images-text-bg-effect{
+    position: absolute;
+    background-color: #181818;
+     background: linear-gradient(
+        to top,
+        rgba(24, 24, 24,1) 60%,
+        rgba(48, 48, 48, 0.1) 100%
+    );
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60%;
+    z-index: 2;
+}
+
+.shop-images-text h2 {
+    
+    font-family: "Montserrat",sans-serif;
+    line-height: 24px;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 35px;
+
+}
+
+.shop-images-text p {
+    color:rgb(166,166,166);
+    margin-bottom: 30px;
+    font-size: 14px;
+    font-weight: 400;
+    font-family:"Montserrat",sans-serif; 
+    
+}
+
+.shop-images-text button {
+    font-family: "Montserrat",sans-serif;
+    width: 80%;
+    padding: 16px 24px;
+    background: transparent;
+    border: 1px solid rgb(202,202,202);
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    font-size:14px;
+    line-height: 21px;
+}
+.shop-images-text button:hover{
+    border: 1px solid white;
+}
+.shop-images-card:hover{
+    border-left: 1px solid rgb(206,206,206);
+    border-bottom: 1px solid rgb(206,206,206);
+}
+
+
+
+/* **********************footercsssss****************** */
+
+
+
+footer{
+    width: 100%;
+    height: 245vh;
+    background-color: black;
+    padding-left: 10vw;
+    padding-right: 10vw;
+    position: relative;
+
+}
+
+.footer-blank-1{
+    width: 100%;
+    height:16vh;
+   
+}
+.footer-sec-1{
+    width:100%;
+    height: 14vh;
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 12px;
+}
+.footer-sec-1-items{
+    background-color: #222222;
+    padding-left: 8px;
+    padding-top: 8px;
+    font-family: "Montserrat",sans-serif;
+    font-weight: 500;
+    font-size: 12px;
+    border: 1px solid #2222227b;
+    
+    color:white;
+}
+.footer-sec-1-items:hover{
+    transform: translateY(-4px);
+    transition: transform 0.3s ease-in-out;
+}
+.footer-sec-1-items img{
+    height: 40px;
+    width: 40px;
+}
+.footer-blank-2{
+    height:10vh;
+    
+}
+.footer-sec-2{
+    width: 100%;
+    height: 92vh;
+   
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 12px;
+}
+.footer-sec-2-items{
+    
+    display: flex;
+    flex-direction: column;
+    font-family: "Montserrat",sans-serif;
+}
+.footer-sec-2-items h4{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 30px;
+    font-family: "Montserrat",sans-serif;
+    color: white;
+    position: relative;
+}
+.foot-head{
+    position: relative;
+    padding-left: 8px;
+}
+
+.foot-head::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 2px;       
+    height: 60%;      
+    background-color: white; 
+    border-radius: 2px;
+    
+}
+.footer-sec-2-items a{
+    font-family: "Montserrat",sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 30px;
+    color: rgb(166,166,166);
+    cursor: pointer;
+    width: fit-content;
+
+}
+.footer-sec-3{
+    width: 100%;
+    height: 55vh;
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 12px;
+}
+.footer-sec-3-items{
+    
+    display: flex;
+    flex-direction: column;
+    font-family: "Montserrat",sans-serif;
+}
+.footer-sec-3-items h4{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 30px;
+    font-family: "Montserrat",sans-serif;
+    color: white;
+    position: relative;
+}
+.footer-sec-3-items a{
+    font-family: "Montserrat",sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 30px;
+    color: rgb(166,166,166);
+    cursor: pointer;
+    width: fit-content;
+
+}
+.footer-sec-3-items a:hover{
+    color: white;
+}
+.footer-sec-2-items a:hover{
+    color: white;
+}
+.footer-sec-4{
+    font-size: 16px;
+    font-family: "Montserrat",sans-serif;
+    font-weight: 400;
+    color:rgb(166,166,166);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.footer-sec-5{
+    font-family: "Oswald",sans-serif;
+    font-weight: 500;
+    font-size: 26px;
+    color: white;
+    display: flex;
+    position: relative;
+    align-items: center;
+    margin-top: 30px;
+    flex-direction: column;
+}
+.footer-sec-5-img{
+    position: absolute;
+
+}
+.footer-sec-5 img{
+    width: 100%; 
+    object-fit: cover;
+    display: block;
+}
+.footer-sec-6{
+    margin-top:15vh;
+    width:100%;
+    height:14vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    
+}
+.footer-sec-6 button{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: #333333;
+    border: none;
+    cursor: pointer;
+     transition:  transform 0.3s ease-in-out;
+    
+}
+.footer-sec-6 button:hover{
+    transform: scale(1.1);
+   
+}
+
+.footer-sec-6 img{
+    height: 20px;
+    width: 20px;
+    
+    
+}
+.footer-sec-7{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    height: 6vh;
+    
+}
+.footer-sec-7 a{
+    font-family: "Montserrat",sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    margin-left:16px;
+    cursor: pointer;
+}
+.footer-sec-8{
+    font-family: "Montserrat",sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    color: rgb(166,166,166);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    height: 6vh;
+    
+}
+
+/* ******************************************************************* */
+/* responsive */
+
